@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+.AppleDouble
+.Icon?
+
+# Node / web
+node_modules/
+dist/
+build/
+.cache/
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# Archives & OS cruft
+*.zip
+Thumbs.db
