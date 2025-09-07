@@ -17,3 +17,6 @@ build/
 # Archives & OS cruft
 *.zip
 Thumbs.db
+
+# Env
+.env
